@@ -13,6 +13,12 @@ The current speculation concerns possible advances in cryptanalysis, the study o
 
 My concern is therefore twofold. A genuine discovery needs a serious response, and a claim this consequential needs more than repetition to become an accepted fact. I would rather see institutions prepare for a change they can explain than watch the public choose between panic and reassurance based on who sounds most certain.
 
+## Update — December 5, 2026 joint statement
+
+Anthropic and OpenAI have now jointly stated that researchers testing their unreleased models independently found mathematical weaknesses in some cryptography used on the internet. The companies say the findings pose no immediate threat to the public, do not affect NIST’s post-quantum standards and are separate from Anthropic’s recent lattice-cryptography papers. They reported the discoveries to the US government and are withholding their methods and exact discovery timelines. Both companies say they are accelerating their own migration to post-quantum cryptography into the first half of 2027, with critical systems moving earlier. [Read the December 5 joint statement](https://www.anthropic.com/news/joint-statement-cryptography).
+
+For me, this changes the discussion: the companies have acknowledged findings, so the story has moved beyond an unnamed rumour. Their statement still does not demonstrate that all encryption has been cracked or that ordinary users’ protected communications can now be decrypted. The argument for preparation is stronger, while the need for independent scrutiny remains. The original November 28 account below explains why those distinctions are important.
+
 ## What encryption means
 
 Encryption uses mathematics and a digital key to turn readable information, such as a message or a file, into scrambled data called ciphertext. The right key lets an authorised recipient turn it back into readable information through decryption. Think of it as locking the contents of a digital envelope: someone may intercept the envelope without being able to read what is inside. Strong encryption is designed to make recovering the contents without the key impractical. It cannot protect the message if someone steals the key or controls the device while the message is open. [NIST’s explanation of encryption](https://csrc.nist.gov/glossary/term/encryption).
